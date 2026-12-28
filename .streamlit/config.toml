@@ -1,0 +1,25 @@
+[server]
+headless = true
+address = "0.0.0.0"
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "viewer"
+showErrorDetails = "none"
+
+[theme]
+baseRadius = "10px"
+
+[theme.light]
+primaryColor = "#1f5fd0"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f4f6f8"
+textColor = "#14181f"
+
+[theme.dark]
+primaryColor = "#7fb0ff"
+backgroundColor = "#12161c"
+secondaryBackgroundColor = "#1a2029"
+textColor = "#eceff3"
